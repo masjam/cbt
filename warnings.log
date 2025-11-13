@@ -1,0 +1,104 @@
+[2025-05-07 09:15:37,140] ERROR in app: Exception on /exam/print/2302ada4-243f-4a01-b354-71848cbcd7d6 [GET]
+Traceback (most recent call last):
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 2077, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1525, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1523, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1509, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask_login/utils.py", line 303, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "/home/aspd/cbt/app/decorators.py", line 16, in decorated_function
+    return f(*args, **kwargs)
+  File "/home/aspd/cbt/app/controllers/exam.py", line 523, in print_all
+    hasil_list = [
+  File "/home/aspd/cbt/app/controllers/exam.py", line 529, in <listcomp>
+    }
+TypeError: unsupported format string passed to NoneType.__format__
+[2025-05-07 09:42:34,772] ERROR in app: Exception on /exam/print/2302ada4-243f-4a01-b354-71848cbcd7d6 [GET]
+Traceback (most recent call last):
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 2077, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1525, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1523, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1509, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask_login/utils.py", line 303, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "/home/aspd/cbt/app/decorators.py", line 16, in decorated_function
+    return f(*args, **kwargs)
+  File "/home/aspd/cbt/app/controllers/exam.py", line 523, in print_all
+    hasil_list = [
+  File "/home/aspd/cbt/app/controllers/exam.py", line 529, in <listcomp>
+    }
+TypeError: unsupported format string passed to NoneType.__format__
+[2025-05-07 09:46:30,853] ERROR in app: Exception on /exam/print/e7092dea-7d4f-4e33-bc95-e491d40ee496 [GET]
+Traceback (most recent call last):
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 2077, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1525, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1523, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1509, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask_login/utils.py", line 303, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "/home/aspd/cbt/app/decorators.py", line 16, in decorated_function
+    return f(*args, **kwargs)
+  File "/home/aspd/cbt/app/controllers/exam.py", line 523, in print_all
+    hasil_list = [
+  File "/home/aspd/cbt/app/controllers/exam.py", line 529, in <listcomp>
+    }
+TypeError: unsupported format string passed to NoneType.__format__
+[2025-05-07 09:50:18,077] ERROR in app: Exception on /exam/print/2302ada4-243f-4a01-b354-71848cbcd7d6 [GET]
+Traceback (most recent call last):
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 2077, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1525, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1523, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1509, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask_login/utils.py", line 303, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "/home/aspd/cbt/app/decorators.py", line 16, in decorated_function
+    return f(*args, **kwargs)
+  File "/home/aspd/cbt/app/controllers/exam.py", line 523, in print_all
+    hasil_list = [
+  File "/home/aspd/cbt/app/controllers/exam.py", line 529, in <listcomp>
+    }
+TypeError: unsupported format string passed to NoneType.__format__
+[2025-05-07 09:50:41,951] ERROR in app: Exception on /exam/print/2302ada4-243f-4a01-b354-71848cbcd7d6 [GET]
+Traceback (most recent call last):
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 2077, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1525, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1523, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask/app.py", line 1509, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/flask_login/utils.py", line 303, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+  File "/home/aspd/cbt/app/decorators.py", line 16, in decorated_function
+    return f(*args, **kwargs)
+  File "/home/aspd/cbt/app/controllers/exam.py", line 523, in print_all
+    hasil_list = [
+  File "/home/aspd/cbt/app/controllers/exam.py", line 529, in <listcomp>
+    }
+TypeError: unsupported format string passed to NoneType.__format__
+[2025-05-07 10:40:09,830] ERROR in base: Exception during reset or similar
+Traceback (most recent call last):
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 739, in _finalize_fairy
+    fairy._reset(pool)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 988, in _reset
+    pool._dialect.do_rollback(self)
+  File "/home/aspd/cbt/cbtenv/lib/python3.9/site-packages/sqlalchemy/engine/default.py", line 682, in do_rollback
+    dbapi_connection.rollback()
+MySQLdb._exceptions.OperationalError: (2006, 'MySQL server has gone away')
